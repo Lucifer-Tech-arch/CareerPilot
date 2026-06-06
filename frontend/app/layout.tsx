@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
+import { CareerPilotChatWidget } from "@/components/chat/CareerPilotChatWidget";
 import { cn } from "@/lib/utils";
 
 const inter = Inter({
@@ -44,6 +45,7 @@ export default function RootLayout({
     >
       <body className="min-h-full bg-background text-foreground antialiased">
         {children}
+        <CareerPilotChatWidget />
       </body>
     </html>
   );
