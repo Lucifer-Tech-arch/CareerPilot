@@ -77,7 +77,7 @@ export function LoginForm() {
             Remember me
           </label>
           <Link
-            href="#"
+            href="/forgot-password"
             className="font-semibold text-[#2A65F5] hover:underline"
           >
             Forgot password?

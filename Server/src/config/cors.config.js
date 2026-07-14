@@ -11,6 +11,7 @@ const corsOptions = {
   allowedHeaders: [
     "Content-Type",
     "Authorization",
+    "X-CSRF-Token",
   ],
 };
 

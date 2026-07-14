@@ -10,6 +10,8 @@ type AuthFormFieldProps = {
   hint?: string;
   icon?: LucideIcon;
   className?: string;
+  value?: string;
+  onChange?: (value: string) => void;
 };
 
 export function AuthFormField({
@@ -21,6 +23,8 @@ export function AuthFormField({
   hint,
   icon: Icon,
   className,
+  value,
+  onChange,
 }: AuthFormFieldProps) {
   return (
     <div className={cn("space-y-2", className)}>
@@ -36,6 +40,8 @@ export function AuthFormField({
           type={type}
           placeholder={placeholder}
           autoComplete={autoComplete}
+          value={value}
+          onChange={onChange ? (event) => onChange(event.target.value) : undefined}
           className={cn(
             "w-full rounded-xl border border-gray-200 bg-gray-50/50 py-3 text-sm text-gray-900 outline-none transition placeholder:text-gray-400",
             "focus:border-[#2A65F5] focus:bg-white focus:ring-2 focus:ring-[#2A65F5]/15",
